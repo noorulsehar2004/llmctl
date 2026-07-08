@@ -1,0 +1,14 @@
+#Python generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+usage_log.jsonl
+test_batch.jsonl
+
+#Virtual environment
+.venv
+
+.env
